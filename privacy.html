@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pantria — Privacy Policy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  body{font-family:system-ui,-apple-system,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#1a1a1a;line-height:1.6}
+  h1{color:#0e7c4a;margin-bottom:4px}
+  h2{color:#0e7c4a;margin-top:32px;font-size:18px}
+  a{color:#0e7c4a}
+  .meta{color:#666;font-size:13px;margin-bottom:24px}
+  ul{padding-left:22px}
+  li{margin-bottom:6px}
+  code{background:#f3f3f3;padding:2px 5px;border-radius:3px;font-size:13px}
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<div class="meta">Pantria · last updated 2026-04-29 · Effective immediately</div>
+
+<p>Pantria ("we", "us") is a food and cosmetic ingredient scanner mobile app. We respect your privacy and collect only what is necessary for the app to work. This policy explains what data we store, how we use it, and the third-party services involved.</p>
+
+<h2>1. Data we collect</h2>
+<ul>
+  <li><b>Email address</b> — used solely for account authentication.</li>
+  <li><b>Profile settings</b> you provide: dietary preferences, allergies, sensitivities, country, pregnancy/child mode, athlete goal, daily macro targets.</li>
+  <li><b>Scans you choose to save</b> — barcode, product name, parsed ingredients, and the score we computed at the time you scanned.</li>
+  <li><b>Daily intake entries</b> you log — food items, kilocalories, and macronutrients.</li>
+  <li><b>Pantry items and shopping list items</b> you add manually — stored only on your device.</li>
+</ul>
+
+<p>All cloud-stored data is owner-scoped via row-level security on Supabase: no other user, and no Pantria operator, can read your history.</p>
+
+<h2>2. Data we do NOT collect</h2>
+<ul>
+  <li>We do not collect or sell your contacts, location, photos, microphone audio, or browsing history.</li>
+  <li>We do not run third-party advertising SDKs.</li>
+  <li>We do not profile you for advertising.</li>
+</ul>
+
+<h2>3. Third-party data sources</h2>
+<p>Product information (names, brands, ingredient lists, nutriments, images) is fetched from the public <a href="https://world.openfoodfacts.org/">Open Food Facts</a> and <a href="https://world.openbeautyfacts.org/">Open Beauty Facts</a> APIs under the Open Database License. These services do not receive your account identity — only the barcode or product name you searched.</p>
+
+<h2>4. Crash reporting</h2>
+<p>Anonymized crash telemetry (Sentry) is sent only when Sentry is configured at build time and never includes personal data, scan content, or your email.</p>
+
+<h2>5. Huawei Health Kit integration (Android, optional, opt-in)</h2>
+<p>If you opt in via <b>Settings → Health → "Sync to Huawei Health"</b>, Pantria writes the following data to the Huawei Health app installed on your device, and only when you tap "Add to today" on a scanned product:</p>
+<ul>
+  <li>Food name (the product you logged)</li>
+  <li>Kilocalories, protein (g), carbohydrates (g), fat (g), sugar (g), salt (g)</li>
+  <li>Timestamp of the entry</li>
+</ul>
+<p><b>Scope requested:</b> <code>https://www.huawei.com/healthkit/nutrition.write</code> (write only). Pantria does <b>not</b> request read access to any Health Kit data.</p>
+<p><b>Data flow:</b> the write happens device-locally between Pantria and Huawei Health. Pantria does not upload Health Kit data to its servers. You can revoke the permission at any time through Huawei Health's permission settings or by toggling off the same setting in Pantria.</p>
+
+<h2>6. Subscriptions and purchases</h2>
+<p>Subscription state (Plus / Pro / Free) is stored against your account so the app can unlock paid features. The actual payment is processed by Huawei In-App Purchases — Pantria never sees your card details. Receipts are validated server-side via a Supabase Edge Function using Huawei's published signature verification key.</p>
+
+<h2>7. Your rights</h2>
+<ul>
+  <li><b>Export:</b> Settings → Account → "Export my data" produces a JSON snapshot of everything we hold for you.</li>
+  <li><b>Delete:</b> Settings → Account → "Delete my account" permanently removes your profile, scans, entitlement, and all linked records.</li>
+  <li><b>Selective delete:</b> "Delete all my scans" clears history while keeping the account.</li>
+</ul>
+
+<h2>8. Children</h2>
+<p>Pantria is not directed at children under 13. The "child mode" setting is a parental aid: it tightens the additive rules used when scoring products for a child the parent is shopping for; it does not collect data about the child.</p>
+
+<h2>9. Data retention</h2>
+<p>Account data is retained until you delete the account or request deletion. Local-device caches (Hive boxes for scan results, recommendations, daily intake, pantry, and shopping list) are removed when you uninstall the app.</p>
+
+<h2>10. Changes</h2>
+<p>If we change this policy materially, the in-app Settings → Privacy policy link and this URL will be updated and dated. Continued use after changes constitutes acceptance.</p>
+
+<h2>11. Contact</h2>
+<p>Questions, deletion requests, or data complaints: <a href="mailto:eraioemad@gmail.com">eraioemad@gmail.com</a></p>
+
+<p style="margin-top:40px;font-size:13px;color:#666;">
+<a href="index.html">← Back to legal index</a>
+</p>
+</body>
+</html>
